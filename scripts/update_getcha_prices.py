@@ -148,9 +148,11 @@ def select_brand(page: Page, brand: str) -> None:
         button.evaluate("(element) => element.click()")
         try:
             page.wait_for_function(
-                """expectedBrand => {
+                r"""expectedBrand => {
                   const heading = document.querySelector('main h1');
-                  return heading && heading.innerText.trim() === expectedBrand;
+                  const title = (heading?.innerText || '').replace(/\s+/g, ' ').trim();
+                  return title === expectedBrand ||
+                    title.startsWith(expectedBrand + ' 가격·할인 정보');
                 }""",
                 arg=brand,
                 timeout=10_000,
@@ -286,7 +288,8 @@ def read_getcha_prices() -> tuple[dict[tuple[str, str], dict], list[str]]:
 
     if not collected:
         raise RuntimeError(
-            "No Getcha trims were matched; all previous prices and dates preserved"
+            "No Getcha trims were matched; all previous prices and dates preserved; "
+            + "; ".join(unmatched[:3])
         )
     return collected, unmatched
 
