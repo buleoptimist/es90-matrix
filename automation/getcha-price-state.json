@@ -1,14 +1,9 @@
 {
-  "checkedAt": "2026-12-03T01:33:15+09:00",
+  "checkedAt": "2026-12-03T08:29:47+09:00",
   "expectedTrimCount": 26,
   "matchedTrimCount": 26,
   "unmatchedTrimCount": 0,
   "unmatchedTrims": [],
-  "priceChangedTrimCount": 4,
-  "priceChangedTrims": [
-    "Hyundai / Premium",
-    "Hyundai / Exclusive",
-    "Hyundai / Calligraphy",
-    "Hyundai / Black Ink"
-  ]
+  "priceChangedTrimCount": 0,
+  "priceChangedTrims": []
 }
