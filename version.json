@@ -1,6 +1,6 @@
 {
-  "version": "2026.10.12.3451",
-  "updatedAt": "2026-12-05T10:25:21+09:00",
+  "version": "2026.10.12.3452",
+  "updatedAt": "2026-12-05T10:30:00+09:00",
   "matrixUpdatedAt": "2026-09-23T09:15:24+09:00",
   "reservationUpdatedAt": "2026-12-05T10:25:18+09:00",
   "chargerCheckedAt": "2026-12-05T07:14:40+09:00",
@@ -8,5 +8,5 @@
   "competitorPriceCheckedAt": "2026-12-04T19:30:15+09:00",
   "subsidyCheckedAt": "2026-12-04T18:08:54+09:00",
   "tmapCheckedAt": "2026-12-05T07:14:40+09:00",
-  "cdsidCheckedAt": "2026-12-04T19:29:59+09:00"
+  "cdsidCheckedAt": "2026-12-05T10:29:59+09:00"
 }
